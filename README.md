@@ -310,6 +310,7 @@ Data-structure-driven banking console app in C++; Swing client-server restaurant
 <div align="center">
 
 <a href="mailto:mukhammadfarrukh@icloud.com"><img src="https://img.shields.io/badge/Email-E63946?style=for-the-badge&logo=icloud&logoColor=white" /></a>
+<a href="https://t.me/mkhmmxd"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 <a href="https://linkedin.com/in/muhammad-farrux"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/dwidcfr"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
