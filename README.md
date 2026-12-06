@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:E63946&height=230&section=header&text=Muhammad%20Farrux%20Odilov&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Engineer%20%E2%80%A2%20Tashkent%2C%20Uzbekistan&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:E63946&height=230&section=header&text=Muhammad%20Farrux%20Odilov&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26amp%3B%20Full-Stack%20Engineer%20%E2%80%A2%20Tashkent%2C%20Uzbekistan&descAlignY=58&descSize=18" width="100%" />
 
 <!-- Typing animation -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=E63946&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Farrux+%F0%9F%91%8B;I+ship+products+end+to+end;Telegram+Mini+Apps+%E2%80%A2+Payments+%E2%80%A2+Postgres;LLM+agents+%E2%80%A2+RAG+%E2%80%A2+Voice+bots+%E2%80%A2+ML;IoT+devices+for+farm+fields+%F0%9F%8C%B1;And+sometimes+my+own+OS+kernel+in+Rust+%F0%9F%A6%80" alt="Typing SVG" />
