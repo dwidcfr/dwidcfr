@@ -116,14 +116,11 @@ farrux = {
       </ul>
     </td>
     <td valign="top" width="20%">
-      <p align="center"><img src="assets/moderno.svg" width="44" /></p>
       <h4 align="center">Freelance</h4>
       <p align="center"><i>Full-Stack Developer</i><br/><b>Apr 2026 – now</b></p>
-      <ul>
-        <li>Moderno store (Mini App)</li>
-        <li>anglostudi course platform</li>
-        <li>The Secret Garden reader + bot</li>
-      </ul>
+      <p><img src="assets/moderno.svg" width="16" /> <a href="https://modernomantex.uz">Moderno</a> store (Mini App)</p>
+      <p><img src="assets/anglostudi.svg" width="16" /> anglostudi course platform</p>
+      <p>📖 The Secret Garden reader + bot</p>
     </td>
     <td valign="top" width="20%">
       <p align="center"><img src="assets/syncall.png" width="44" /></p>
