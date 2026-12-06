@@ -11,6 +11,8 @@
 <img src="https://komarev.com/ghpvc/?username=dwidcfr&label=Profile%20views&color=E63946&style=for-the-badge" alt="Profile views" />
 <a href="https://github.com/dwidcfr?tab=followers"><img src="https://img.shields.io/github/followers/dwidcfr?label=Followers&style=for-the-badge&color=E63946&labelColor=000" alt="Followers" /></a>
 <img src="https://img.shields.io/badge/Location-Tashkent%2C%20UZ-blueviolet?style=for-the-badge&labelColor=000" alt="Location" />
+<br/>
+<a href="https://dwidcfr.github.io"><img src="https://img.shields.io/badge/Portfolio-dwidcfr.github.io-E63946?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=000" alt="Portfolio" /></a>
 
 </div>
 
@@ -310,6 +312,7 @@ Data-structure-driven banking console app in C++; Swing client-server restaurant
 <div align="center">
 
 <a href="mailto:mukhammadfarrukh@icloud.com"><img src="https://img.shields.io/badge/Email-E63946?style=for-the-badge&logo=icloud&logoColor=white" /></a>
+<a href="https://dwidcfr.github.io"><img src="https://img.shields.io/badge/Portfolio-E63946?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://t.me/mkhmmxd"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 <a href="https://linkedin.com/in/muhammad-farrux"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/dwidcfr"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
